@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily News Portal</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            font-size: 1rem;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 3vh;
+        }
+
+        header h1 {
+            font-size: 2rem;
+        }
+
+        nav {
+            background-color: darkblue;
+            text-align: center;
+            padding: 1em;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 1em;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2vw;
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        .news {
+            background-color: white;
+            padding: 1em;
+            width: 30%;
+            border: 1px solid navy;
+            border-radius: 8px;
+            box-sizing: border-box;
+        }
+
+        .news h2 {
+            color: darkblue;
+            font-size: 1.5rem;
+        }
+
+        footer {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 1em;
+            margin-top: 20px;
+        }
+
+        @media screen and (max-width: 1024px) {
+            .news {
+                width: 45%;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .news {
+                width: 100%;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body style="background-color: rgb(183, 220, 255);">
+
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Latest News and Updates</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#education">Education</a>
+        <a href="#technology">Technology</a>
+        <a href="#sports">Sports</a>
+    </nav>
+
+    <h2 id="home" style="text-align: center;">Latest News</h2>
+
+    <div class="container">
+
+        <div class="news" id="education">
+            <h2>Education News</h2>
+            <p>Colleges are introducing new courses to improve
+               practical skills among students.</p>
+        </div>
+
+        <div class="news" id="technology">
+            <h2>Technology News</h2>
+            <p>Artificial intelligence is becoming an important
+               part of modern technology.</p>
+        </div>
+
+        <div class="news" id="sports">
+            <h2>Sports News</h2>
+            <p>College students are preparing for the upcoming
+               annual sports competition.</p>
+        </div>
+
+        <div class="news">
+            <h2>Business News</h2>
+            <p>New startups are creating employment opportunities
+               for young graduates.</p>
+        </div>
+
+        <div class="news">
+            <h2>Environment News</h2>
+            <p>Students are participating in tree plantation
+               and cleanliness activities.</p>
+        </div>
+
+        <div class="news">
+            <h2>Campus News</h2>
+            <p>The college is planning cultural events and
+               technical competitions for students.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Created by Raghav Singla</p>
+        <p>Class: G15 | Roll No: 2610990296</p>
+    </footer>
+
+</body>
+</html>

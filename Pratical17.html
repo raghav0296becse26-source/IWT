@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>CSS Animation and Transforms</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: navy;
+            animation: heading 3s infinite;
+        }
+
+        @keyframes heading {
+            0% {
+                color: navy;
+            }
+            50% {
+                color: green;
+            }
+            100% {
+                color: navy;
+            }
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin: 30px;
+        }
+
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border: 2px solid navy;
+            border-radius: 10px;
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 5px 5px 15px gray;
+        }
+
+        img {
+            width: 180px;
+            height: 150px;
+            object-fit: contain;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.4s, transform 0.4s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        .offer {
+            background-color: darkred;
+            color: white;
+            padding: 10px;
+            width: 200px;
+            margin: 20px auto;
+            animation: offer 2s infinite;
+        }
+
+        @keyframes offer {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+
+        footer {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body style="background-color: rgb(183, 220, 255);">
+
+    <h1>Electronic Product Store</h1>
+    <hr>
+
+    <div class="offer">Special Discount - 20% OFF</div>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="mouse.jpg" alt="Wireless Mouse">
+            <h2>Wireless Mouse</h2>
+            <p>Comfortable mouse for daily use.</p>
+            <h3>Rs. 599</h3>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="keyboard.jpg" alt="Keyboard">
+            <h2>Keyboard</h2>
+            <p>Keyboard with smooth keys.</p>
+            <h3>Rs. 899</h3>
+            <button>Buy Now</button>
+        </div>
+
+        <div class="card">
+            <img src="headphone.jpg" alt="Headphones">
+            <h2>Headphones</h2>
+            <p>Headphones with clear sound.</p>
+            <h3>Rs. 1499</h3>
+            <button>Buy Now</button>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <footer>
+        <p>Created by Raghav Singla</p>
+        <p>Class: G15 | Roll No: 2610990296</p>
+    </footer>
+
+</body>
+</html>

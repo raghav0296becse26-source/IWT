@@ -1,0 +1,302 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client-Server Architecture and HTTP</title>
+</head>
+
+<body style="background-color: rgb(183, 220, 255);">
+
+    <h1>Client-Server Architecture and HTTP</h1>
+
+    <h2>1. Introduction</h2>
+
+    <p>
+        In modern web development, most applications operate on a
+        client-server architecture. This model separates the system
+        into two main components — the client (user interface) and
+        the server (data provider). Communication between them
+        happens through the HTTP protocol, where the client sends
+        requests, and the server responds with the requested resources.
+    </p>
+
+    <h2>2. Client-Server Architecture</h2>
+
+    <h3>2.1 Definition</h3>
+
+    <p>
+        Client-server architecture is a network design where multiple
+        clients (users or devices) request and receive services from
+        a central server. It is the backbone of how websites and web
+        applications function on the internet.
+    </p>
+
+    <h3>2.2 Components</h3>
+
+    <h4>Client:</h4>
+
+    <ul>
+        <li>
+            The client is typically a web browser (such as Chrome,
+            Edge, or Firefox) or a mobile application.
+        </li>
+        <li>
+            It sends HTTP requests to the server to fetch resources
+            such as web pages, images, or data.
+        </li>
+    </ul>
+
+    <h4>Server:</h4>
+
+    <ul>
+        <li>
+            The server is a computer or software system that hosts
+            the website or application.
+        </li>
+        <li>
+            It processes client requests, performs necessary operations
+            (like database access or computation), and sends back
+            HTTP responses.
+        </li>
+    </ul>
+
+    <h4>Database (Optional but Common):</h4>
+
+    <ul>
+        <li>Stores and manages data requested by the client.</li>
+        <li>
+            The server often communicates with the database before
+            sending responses back to the client.
+        </li>
+    </ul>
+
+    <h2>3. How the Client-Server Model Works</h2>
+
+    <ol>
+        <li>
+            The user opens a web browser and enters a URL
+            (e.g., https://www.example.com).
+        </li>
+        <li>
+            The client (browser) sends an HTTP request to the
+            web server hosting that domain.
+        </li>
+        <li>
+            The server receives the request, processes it, and sends
+            an HTTP response back to the browser.
+        </li>
+        <li>
+            The browser interprets the response (usually HTML, CSS,
+            JavaScript, or JSON) and displays the web page to the user.
+        </li>
+    </ol>
+
+    <h4>Example Flow:</h4>
+
+    <p>
+        <b>Request:</b> GET /index.html HTTP/1.1
+    </p>
+
+    <p>
+        <b>Response:</b> HTTP/1.1 200 OK + HTML content of the web page
+    </p>
+
+    <h2>4. HTTP Requests and Responses</h2>
+
+    <h3>4.1 HTTP Request</h3>
+
+    <p>
+        An HTTP request is a message sent by the client to the server.
+        It includes:
+    </p>
+
+    <ul>
+        <li>
+            <b>Request Line:</b> Defines the method, URL, and HTTP
+            version (e.g., GET /home HTTP/1.1).
+        </li>
+        <li>
+            <b>Headers:</b> Provide additional information such as
+            the browser type, accepted data formats, and cookies.
+        </li>
+        <li>
+            <b>Body (Optional):</b> Contains data sent to the server
+            (commonly used in POST requests).
+        </li>
+    </ul>
+
+    <h4>Common HTTP Methods:</h4>
+
+    <table border="1" cellpadding="10"
+           style="border-collapse: collapse; width: 100%;">
+        <tr>
+            <th>Method</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>GET</td>
+            <td>Requests data from the server.</td>
+        </tr>
+        <tr>
+            <td>POST</td>
+            <td>Sends data to the server.</td>
+        </tr>
+        <tr>
+            <td>PUT</td>
+            <td>Creates or replaces a resource on the server.</td>
+        </tr>
+        <tr>
+            <td>DELETE</td>
+            <td>Removes data from the server.</td>
+        </tr>
+    </table>
+
+    <h3>4.2 HTTP Response</h3>
+
+    <p>
+        An HTTP response is the server's reply to the client's request.
+        It includes:
+    </p>
+
+    <ul>
+        <li>
+            <b>Status Line:</b> Contains the HTTP version, status code,
+            and message (e.g., HTTP/1.1 200 OK).
+        </li>
+        <li>
+            <b>Headers:</b> Include information such as content type
+            and server details.
+        </li>
+        <li>
+            <b>Body:</b> Contains the requested data, such as an HTML
+            page or JSON object, when applicable.
+        </li>
+    </ul>
+
+    <h4>Common Status Codes:</h4>
+
+    <table border="1" cellpadding="10"
+           style="border-collapse: collapse; width: 100%;">
+        <tr>
+            <th>Code</th>
+            <th>Meaning</th>
+            <th>Category</th>
+            <th>Description</th>
+        </tr>
+        <tr>
+            <td>200</td>
+            <td>OK</td>
+            <td>Success</td>
+            <td>The request was successful.</td>
+        </tr>
+        <tr>
+            <td>404</td>
+            <td>Not Found</td>
+            <td>Client Error</td>
+            <td>The resource could not be found.</td>
+        </tr>
+        <tr>
+            <td>500</td>
+            <td>Internal Server Error</td>
+            <td>Server Error</td>
+            <td>A problem occurred on the server.</td>
+        </tr>
+        <tr>
+            <td>301</td>
+            <td>Moved Permanently</td>
+            <td>Redirection</td>
+            <td>The resource has a new URL.</td>
+        </tr>
+    </table>
+
+    <h2>
+        5. Observing HTTP Requests and Responses Using Browser
+        Developer Tools
+    </h2>
+
+    <p>
+        Modern browsers come with built-in Developer Tools that allow
+        developers to inspect network activity, including HTTP requests
+        and responses exchanged between the browser and the server.
+    </p>
+
+    <h3>5.1 Opening Developer Tools</h3>
+
+    <p><b>In Google Chrome or Microsoft Edge:</b></p>
+
+    <ol>
+        <li>
+            Press F12 or Ctrl + Shift + I (Windows) /
+            Cmd + Option + I (Mac).
+        </li>
+        <li>Go to the Network tab.</li>
+    </ol>
+
+    <h3>5.2 Observing Network Activity</h3>
+
+    <ol>
+        <li>Open the Network tab before loading a web page.</li>
+        <li>
+            Refresh the page (F5). You will see a list of network
+            requests made by the browser.
+        </li>
+        <li>
+            Each entry represents a resource (HTML, CSS, JavaScript,
+            image, etc.) requested by the browser.
+        </li>
+    </ol>
+
+    <h3>5.3 Inspecting a Request</h3>
+
+    <p>Click on a request to see its details, including:</p>
+
+    <ul>
+        <li>
+            <b>Headers:</b> Shows request and response headers
+            (e.g., Content-Type, User-Agent, Set-Cookie).
+        </li>
+        <li>
+            <b>Preview / Response:</b> Displays the server's
+            response content.
+        </li>
+        <li>
+            <b>Timing:</b> Displays how long each phase of the
+            request took (DNS lookup, connection, etc.).
+        </li>
+    </ul>
+
+    <h3>5.4 Example Observation</h3>
+
+    <p>
+        When you visit
+        <a href="https://example.com" target="_blank"
+           rel="noopener noreferrer">https://example.com</a>:
+    </p>
+
+    <ul>
+        <li>You will see a GET request to / (the homepage).</li>
+        <li>
+            A successful response may return HTTP 200 OK along
+            with the HTML content.
+        </li>
+        <li>
+            Additional requests may be made for CSS, JavaScript,
+            and images if they are referenced in the HTML.
+        </li>
+    </ul>
+
+    <h2>6. Conclusion</h2>
+
+    <p>
+        The client-server architecture is fundamental to how the web
+        operates. The client sends HTTP requests to the server, which
+        processes them and returns responses. Using browser Developer
+        Tools, developers can observe and analyze these HTTP interactions
+        to debug issues, optimize performance, and better understand
+        how web applications function.
+    </p>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    padding: 15px;
+    font-size: 2rem;
+    text-transform: uppercase;
+}
+
+p {
+    color: #333333;
+    font-size: 16px;
+}
+
+li {
+    color: darkgreen;
+    margin: 8px;
+    font-size: 18px;
+}
+
+footer {
+    background-color: lightblue;
+    text-align: center;
+    padding: 10px;
+    margin-top: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}

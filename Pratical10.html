@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible College Student Portal</title>
+</head>
+<body style="background-color: rgb(183, 220, 255);">
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to your student dashboard</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a> |
+        <a href="#profile">Student Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <main id="main-content">
+
+        <section id="home">
+            <h2>Home</h2>
+            <p>
+                Welcome to the college portal. Here you can view notices,
+                manage your profile and check your courses.
+            </p>
+
+            <figure>
+                <img src="chitkara.jpg"
+                     alt="Students studying together in a college classroom"
+                     width="300">
+                <figcaption>Students learning at college</figcaption>
+            </figure>
+
+            <h3>Latest Announcements</h3>
+            <ul>
+                <li>New semester classes will start soon.</li>
+                <li>Check your class timetable regularly.</li>
+                <li>Submit assignments before the due date.</li>
+            </ul>
+
+            <button type="button" onclick="showMessage()">
+                View Notice
+            </button>
+
+            <p id="notice" role="status" aria-live="polite"></p>
+        </section>
+
+        <hr>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+
+            <form id="profileForm">
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="name">Full Name:</label><br>
+                    <input type="text" id="name" name="name"
+                           autocomplete="name" required>
+                    <br><br>
+
+                    <label for="roll">Roll Number:</label><br>
+                    <input type="text" id="roll" name="roll"
+                           required>
+                    <br><br>
+
+                    <label for="email">College Email Address:</label><br>
+                    <input type="email" id="email" name="email"
+                           autocomplete="email" required>
+                    <br><br>
+
+                    <button type="submit">Save Profile</button>
+                    <button type="reset">Clear Form</button>
+                </fieldset>
+            </form>
+
+            <p id="profileMsg" role="status" aria-live="polite"></p>
+        </section>
+
+        <hr>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <table border="1" cellpadding="8">
+                <caption>Current Semester Courses</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Course</th>
+                        <th scope="col">Subject</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B.Tech CSE</td>
+                        <td>Web Technology</td>
+                        <td>Ongoing</td>
+                    </tr>
+                    <tr>
+                        <td>B.Tech CSE</td>
+                        <td>Programming in C</td>
+                        <td>Ongoing</td>
+                    </tr>
+                    <tr>
+                        <td>B.Tech CSE</td>
+                        <td>Mathematics</td>
+                        <td>Ongoing</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="feedback">
+            <h2>Student Feedback</h2>
+
+            <form id="feedbackForm">
+                <fieldset>
+                    <legend>Share Your Experience</legend>
+
+                    <label for="rating">Rate the Portal:</label><br>
+                    <select id="rating" name="rating" required>
+                        <option value="">Select a rating</option>
+                        <option value="Excellent">Excellent</option>
+                        <option value="Good">Good</option>
+                        <option value="Average">Average</option>
+                        <option value="Poor">Poor</option>
+                    </select>
+                    <br><br>
+
+                    <label for="comments">Your Feedback:</label><br>
+                    <textarea id="comments" name="comments"
+                              rows="4" cols="35"
+                              placeholder="Enter your comments"
+                              required></textarea>
+                    <br><br>
+
+                    <button type="submit">Submit Feedback</button>
+                </fieldset>
+            </form>
+
+            <p id="feedbackMsg" role="status" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>College Student Portal &copy; 2026</p>
+        <address>
+            Contact us at
+            <a href="mailto:support@college.edu">College Support</a>
+        </address>
+        <a href="#main-content">Back to Main Content</a>
+    </footer>
+
+    <script>
+        function showMessage() {
+            document.getElementById("notice").textContent =
+                "Notice: Please check your timetable regularly.";
+        }
+
+        document.getElementById("profileForm").onsubmit = function(event) {
+            event.preventDefault();
+            document.getElementById("profileMsg").textContent =
+                "Profile details submitted successfully!";
+        };
+
+        document.getElementById("feedbackForm").onsubmit = function(event) {
+            event.preventDefault();
+            document.getElementById("feedbackMsg").textContent =
+                "Thank you! Your feedback has been received.";
+        };
+    </script>
+
+</body>
+</html>
